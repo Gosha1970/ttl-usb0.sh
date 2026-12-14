@@ -1,8 +1,11 @@
 Требования OpenWrt
-Интерфейс USB-модема называется usb0 (проверьте через ifconfig -a)
-Используется nftables с цепочкой inet fw4 mangle_postrouting
-Установлены пакеты: kmod-nft-*, procd_nftables
 
+Интерфейс USB-модема называется usb0 (проверьте через ifconfig -a)
+
+Используется nftables с цепочкой inet fw4 mangle_postrouting
+
+Установлены пакеты: kmod-nft-*, procd_nftables
+*******************************************************************************
 
 /etc/ttl-usb0.sh - основной скрипт изменения TTL
 
